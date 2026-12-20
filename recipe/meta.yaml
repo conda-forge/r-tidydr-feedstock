@@ -3,7 +3,7 @@
 
 package:
   name: r-tidydr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a0addf76717058a183c67c9d6cfd1539e0fcd29bd720f7c99a6b2a2234c3ac31
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
